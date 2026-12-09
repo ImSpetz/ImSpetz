@@ -8,3 +8,7 @@ Student la UPG Ploiesti.
 
 ## Proiecte
 - [Nutrition Plan App]
+
+## 📄 My CV
+
+[View / Download my CV](./CV%20Baicu%20Adrian%20Alessandro(1).pdf)
