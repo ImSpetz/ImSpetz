@@ -11,4 +11,4 @@ Student la UPG Ploiesti.
 
 ## 📄 My CV
 
-[View / Download my CV](./CV%20Baicu%20Adrian%20Alessandro(1).pdf)
+[View / Download my CV](./CV%20Baicu%20Adrian%20Alessandro.pdf)
